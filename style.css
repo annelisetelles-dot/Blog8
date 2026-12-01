@@ -1,0 +1,33 @@
+
+body{background-color:#790000;}
+    h1{color: #962a28;}
+
+.caixa1{margin: 10px;font-family:initial; color:white;}
+    h2{color: rgb(85, 30, 29);}
+    .titulo{text-align: center;color: white;background-color: rgba(163, 76, 76, 0.664); border-radius: 10px; padding: 15px;margin: 25px auto;max-width:  900px;border: 3px double rgba(48, 146, 56, 0.815) }
+    img{border: 3px solid rgb(240, 155, 160); border-radius: 20px;}
+     body{background-image:  url(onça2.png); background-repeat: no-repeat; background-position: center top; background-size: 200% auto;
+font-family: Arial, Helvetica, sans-serif;}
+ div{ background: linear-gradient(120deg,#80002093, #e23f57a6);
+    margin: 200px;border-radius: 10px; border: solid pink;max-width: 3900px;}
+
+    nav a{
+    background-color: rgb(204, 114, 114);
+    text-decoration: none;
+    border: 1px solid;
+    padding: 6px 14px;
+    margin: 4px;
+    border-radius: 5px;
+    font-size: 13px;
+    display: inline-block;}
+
+    nav a:hover{background-color: rgb(110, 37, 37);}
+    nav a:active{border-color: rgb(204, 105, 125);}
+
+    footer{
+    background-color: #612525;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 15px;
+     font-family:Arial, Helvetica, sans-serif;}

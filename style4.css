@@ -1,0 +1,25 @@
+ body{background-color:#cc7171;}
+    h1{color: #dfa09f;}
+    .titulo{text-align: center;color: white;background-color: rgba(163, 76, 76, 0.664); border-radius: 10px; padding: 15px;margin: 25px auto;max-width:  900px;border: 3px double rgba(146, 48, 48, 0.815) }
+    .Block{display:block; background-color: #a3404f; margin: 10px} 
+     body{background-image:  url(blog.jpg); background-repeat: no-repeat; background-position: center top; background-size: 115% auto;
+font-family: Arial, Helvetica, sans-serif;}
+ div{background-color: rgba(170, 111, 55, 0.425);
+    margin: 20px;}
+     body{background-image:  url(onça2.png); background-repeat: no-repeat; background-position: center top; background-size: 200% auto;}
+      tbody tr:nth-child(odd){background: #B9654B;} 
+     tbody tr:nth-child(even){background: rgb(146, 50, 5);}
+     nav a{
+    background-color: rgb(204, 114, 114);
+    text-decoration: none;
+    border: 1px solid;
+    padding: 6px 14px;
+    margin: 4px;
+    border-radius: 5px;
+    font-size: 13px;
+    display: inline-block;}
+
+     nav a:hover{background-color: rgb(110, 37, 37);}
+
+     .titulo{animation: aumentar 2s infinite;}
+        @keyframes aumentar{0%{transform: scale(1);} 50%{transform: scale(1.1);} 100%{transform: scale(1);}}

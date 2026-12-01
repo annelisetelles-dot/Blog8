@@ -1,0 +1,26 @@
+ body{background-color:#cc7171;}
+    h2{color: #dfa09f;}
+    h2{color: #dfa09f;}
+     .titulo{text-align: center;color: white;background-color: rgba(163, 76, 76, 0.664); border-radius: 10px; padding: 15px;margin: 25px auto;max-width:  900px;border: 3px double rgba(146, 48, 48, 0.815) }
+    .button{border:3px dashed orangered}
+    input{border: 2px dashed pink;}
+    body{background-image:  url(fundo-blog.jpg); background-repeat: no-repeat; background-position: center top; background-size: 115% auto;
+font-family: Arial, Helvetica, sans-serif;}
+ div{background-color: rgba(170, 111, 55, 0.425);
+    margin: 20px;}
+    button{background: #F08080; border: none; padding: 12px 20px; cursor: pointer;}
+    button:active{background: #da5959;}
+    button:hover{background-color: #DC143C;} 
+   input{border: 2px dashed pink;}
+    input[type="file"]{color: white;}
+    nav a{
+    background-color: rgb(204, 114, 114);
+    text-decoration: none;
+    border: 1px solid;
+    padding: 6px 14px;
+    margin: 4px;
+    border-radius: 5px;
+    font-size: 13px;
+    display: inline-block;}
+     nav a:hover{background-color: rgb(110, 37, 37);}
+    
